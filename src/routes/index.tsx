@@ -113,13 +113,13 @@ function AuroraGardenPage() {
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <a
-                href="#empreendimento"
+                href="#lazer"
                 className="bg-gradient-to-r from-[oklch(0.88_0.09_85)] via-[oklch(0.72_0.14_75)] to-[oklch(0.88_0.09_85)] text-emerald-night font-sans tracking-luxury text-xs px-8 py-4 shadow-gold hover:brightness-110 transition"
               >
                 CONHECER O CONDOMÍNIO
               </a>
               <a
-                href="#empreendimento"
+                href="#lazer"
                 className="border border-cream/40 text-cream font-sans tracking-luxury text-xs px-8 py-4 hover:border-gold hover:text-gold transition"
               >
                 CONHECER O CONDOMÍNIO
