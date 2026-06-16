@@ -225,6 +225,11 @@ function AuroraGardenPage() {
         </div>
       </section>
 
+      {/* PARCEIROS MARQUEE */}
+      <section id="parceiros">
+        <PartnersMarquee />
+      </section>
+
       {/* LOCALIZAÇÃO */}
       <section
         id="localizacao"
