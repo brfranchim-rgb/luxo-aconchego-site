@@ -83,10 +83,9 @@ function AuroraGardenPage() {
         <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 md:px-10 py-6">
           <div className="font-display tracking-[0.3em] text-cream text-sm">AURORA · GARDEN</div>
           <ul className="hidden md:flex items-center gap-10 text-[0.72rem] tracking-luxury text-cream/85">
-            <li><a href="#empreendimento" className="hover:text-gold transition">O EMPREENDIMENTO</a></li>
             <li><a href="#lazer" className="hover:text-gold transition">LAZER</a></li>
-            <li><a href="#localizacao" className="hover:text-gold transition">LOCALIZAÇÃO</a></li>
             <li><a href="#parceiros" className="hover:text-gold transition">PARCEIROS</a></li>
+            <li><a href="#localizacao" className="hover:text-gold transition">LOCALIZAÇÃO</a></li>
           </ul>
         </nav>
       </header>
@@ -114,13 +113,13 @@ function AuroraGardenPage() {
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <a
-                href="#empreendimento"
+                href="#lazer"
                 className="bg-gradient-to-r from-[oklch(0.88_0.09_85)] via-[oklch(0.72_0.14_75)] to-[oklch(0.88_0.09_85)] text-emerald-night font-sans tracking-luxury text-xs px-8 py-4 shadow-gold hover:brightness-110 transition"
               >
                 CONHECER O CONDOMÍNIO
               </a>
               <a
-                href="#empreendimento"
+                href="#lazer"
                 className="border border-cream/40 text-cream font-sans tracking-luxury text-xs px-8 py-4 hover:border-gold hover:text-gold transition"
               >
                 CONHECER O CONDOMÍNIO
@@ -153,9 +152,9 @@ function AuroraGardenPage() {
       </section>
 
       {/* SOBRE */}
-      <section id="empreendimento" className="py-28 px-6 md:px-10 bg-cream">
+      <section id="sobre" className="py-28 px-6 md:px-10 bg-cream">
         <div className="max-w-6xl mx-auto text-center">
-          <GoldOrnament label="O EMPREENDIMENTO" />
+          <GoldOrnament label="SOBRE O CONDOMÍNIO" />
           <h2 className="font-display text-4xl md:text-6xl text-emerald-night leading-tight">
             Uma obra-prima residencial
             <br />
@@ -171,11 +170,11 @@ function AuroraGardenPage() {
         <div className="max-w-6xl mx-auto mt-20 grid md:grid-cols-4 gap-8">
           {[
             { t: "Acabamento Premium", d: "Materiais nobres selecionados em cada superfície." },
-            { t: "Áreas Verdes", d: "Jardins suspensos, paisagismo assinado e lazer completo." },
+            { t: "Áreas Verdes", d: "Jardins suspensos, paisagismo assinuedo e lazer completo." },
             { t: "Segurança e Tecnologia", d: "Sistema integrado 24h, automação e portaria blindada." },
             { t: "Vagas Cobertas", d: "Garagem ampla com vagas privativas e área para visitantes." },
           ].map((f) => (
-            <div key={t_safe(f.t)} className="text-center px-4">
+            <div key={f.t} className="text-center px-4">
               <div className="mx-auto w-14 h-14 border border-gold rotate-45 flex items-center justify-center mb-5">
                 <span className="-rotate-45 text-gold text-xl">◆</span>
               </div>
@@ -187,6 +186,7 @@ function AuroraGardenPage() {
           ))}
         </div>
       </section>
+
 
       {/* LAZER GALLERY */}
       <section id="lazer" className="py-28 px-6 md:px-10 bg-emerald-night text-cream">
