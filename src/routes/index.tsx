@@ -83,10 +83,9 @@ function AuroraGardenPage() {
         <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 md:px-10 py-6">
           <div className="font-display tracking-[0.3em] text-cream text-sm">AURORA · GARDEN</div>
           <ul className="hidden md:flex items-center gap-10 text-[0.72rem] tracking-luxury text-cream/85">
-            <li><a href="#empreendimento" className="hover:text-gold transition">O EMPREENDIMENTO</a></li>
             <li><a href="#lazer" className="hover:text-gold transition">LAZER</a></li>
-            <li><a href="#localizacao" className="hover:text-gold transition">LOCALIZAÇÃO</a></li>
             <li><a href="#parceiros" className="hover:text-gold transition">PARCEIROS</a></li>
+            <li><a href="#localizacao" className="hover:text-gold transition">LOCALIZAÇÃO</a></li>
           </ul>
         </nav>
       </header>
