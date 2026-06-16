@@ -2,9 +2,6 @@ const partners = [
   { name: "IMOBILIÁRIA MEDEIROS", featured: true },
   { name: "Banco Construir" },
   { name: "Studio Arquitetura V&M" },
-  { name: "Paisagismo Verdana" },
-  { name: "Schindler Elevadores" },
-  { name: "Deca Premium" },
 ];
 
 export function PartnersMarquee() {
