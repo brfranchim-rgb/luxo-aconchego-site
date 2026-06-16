@@ -114,10 +114,10 @@ function AuroraGardenPage() {
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <a
-                href="#contato"
+                href="#empreendimento"
                 className="bg-gradient-to-r from-[oklch(0.88_0.09_85)] via-[oklch(0.72_0.14_75)] to-[oklch(0.88_0.09_85)] text-emerald-night font-sans tracking-luxury text-xs px-8 py-4 shadow-gold hover:brightness-110 transition"
               >
-                SOLICITAR CONDIÇÕES
+                CONHECER O CONDOMÍNIO
               </a>
               <a
                 href="#empreendimento"
@@ -222,46 +222,6 @@ function AuroraGardenPage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* PLANTAS */}
-      <section id="plantas" className="py-28 px-6 md:px-10 bg-cream">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
-          <div>
-            <img
-              src={interiorImg}
-              alt="Living amplo com vista para a cidade"
-              width={1280}
-              height={960}
-              loading="lazy"
-              className="w-full h-[520px] object-cover shadow-luxury"
-            />
-          </div>
-          <div>
-            <GoldOrnament label="PLANTAS & TIPOLOGIAS" />
-            <h2 className="font-display text-4xl md:text-5xl text-emerald-night leading-tight">
-              Espaços generosos,<br /><em className="italic text-gold font-normal">desenhados para a sua vida.</em>
-            </h2>
-            <p className="mt-6 font-serif text-lg text-emerald-night/75 leading-relaxed">
-              Apartamentos de 3 e 4 suítes, com plantas a partir de 142 m² e coberturas duplex
-              exclusivas. Living integrado, varanda gourmet com churrasqueira e suíte master
-              com closet.
-            </p>
-
-            <div className="mt-8 grid grid-cols-3 gap-4 border-y border-gold/40 py-6">
-              <Stat label="Metragem" value="142–310 m²" />
-              <Stat label="Suítes" value="3 a 4" />
-              <Stat label="Vagas" value="2 a 4" />
-            </div>
-
-            <a
-              href="#contato"
-              className="inline-block mt-10 bg-emerald-night text-gold border border-gold/60 font-sans tracking-luxury text-xs px-8 py-4 hover:bg-gold hover:text-emerald-night transition"
-            >
-              RECEBER PLANTAS COMPLETAS
-            </a>
-          </div>
         </div>
       </section>
 
