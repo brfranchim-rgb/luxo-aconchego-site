@@ -260,42 +260,10 @@ function AuroraGardenPage() {
         </div>
       </section>
 
-      {/* CONTATO */}
-      <section id="contato" className="py-28 px-6 md:px-10 bg-cream">
-        <div className="max-w-3xl mx-auto text-center">
-          <GoldOrnament label="AGENDE SUA VISITA" />
-          <h2 className="font-display text-4xl md:text-5xl text-emerald-night">
-            Viva o Aurora Garden<br />
-            <em className="italic text-gold font-normal">antes de todos.</em>
-          </h2>
-          <p className="mt-4 font-serif text-lg text-emerald-night/70">
-            Lançamento das primeiras unidades em <strong>15/05/2025</strong>. Garanta condições
-            especiais de pré-lançamento.
-          </p>
-
-          <form
-            className="mt-12 grid md:grid-cols-2 gap-4 text-left"
-            onSubmit={(e) => {
-              e.preventDefault();
-              alert("Em breve nossa equipe entrará em contato. Obrigado!");
-            }}
-          >
-            <Field label="Nome completo" name="nome" />
-            <Field label="Telefone / WhatsApp" name="telefone" />
-            <Field label="E-mail" name="email" className="md:col-span-2" />
-            <Field label="Mensagem (opcional)" name="msg" textarea className="md:col-span-2" />
-            <button
-              type="submit"
-              className="md:col-span-2 bg-emerald-night text-gold border border-gold/60 font-sans tracking-luxury text-xs px-8 py-5 hover:bg-gradient-to-r hover:from-[oklch(0.88_0.09_85)] hover:to-[oklch(0.72_0.14_75)] hover:text-emerald-night transition"
-            >
-              QUERO RECEBER MAIS INFORMAÇÕES
-            </button>
-          </form>
-        </div>
-      </section>
-
       {/* PARCEIROS MARQUEE */}
-      <PartnersMarquee />
+      <section id="parceiros">
+        <PartnersMarquee />
+      </section>
 
       {/* FOOTER */}
       <footer className="bg-emerald-night text-cream/80 py-16 px-6 md:px-10">
