@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PartnersMarquee } from "@/components/PartnersMarquee";
 import heroImg from "@/assets/aurora-hero.jpg";
 import poolImg from "@/assets/aurora-pool.jpg";
 import lobbyImg from "@/assets/aurora-lobby.jpg";
