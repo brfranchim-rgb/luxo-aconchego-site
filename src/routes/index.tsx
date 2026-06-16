@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { PartnersMarquee } from "@/components/PartnersMarquee";
 import heroImg from "@/assets/aurora-hero.jpg";
 import poolImg from "@/assets/aurora-pool.jpg";
 import lobbyImg from "@/assets/aurora-lobby.jpg";
@@ -84,16 +85,9 @@ function AuroraGardenPage() {
           <ul className="hidden md:flex items-center gap-10 text-[0.72rem] tracking-luxury text-cream/85">
             <li><a href="#empreendimento" className="hover:text-gold transition">O EMPREENDIMENTO</a></li>
             <li><a href="#lazer" className="hover:text-gold transition">LAZER</a></li>
-            <li><a href="#plantas" className="hover:text-gold transition">PLANTAS</a></li>
             <li><a href="#localizacao" className="hover:text-gold transition">LOCALIZAÇÃO</a></li>
-            <li><a href="#contato" className="hover:text-gold transition">CONTATO</a></li>
+            <li><a href="#parceiros" className="hover:text-gold transition">PARCEIROS</a></li>
           </ul>
-          <a
-            href="#contato"
-            className="hidden md:inline-block border border-gold/70 text-gold text-[0.7rem] tracking-luxury px-5 py-2.5 hover:bg-gold hover:text-emerald-night transition"
-          >
-            AGENDAR VISITA
-          </a>
         </nav>
       </header>
 

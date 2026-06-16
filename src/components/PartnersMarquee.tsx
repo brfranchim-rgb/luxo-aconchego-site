@@ -5,8 +5,6 @@ const partners = [
   { name: "Paisagismo Verdana" },
   { name: "Schindler Elevadores" },
   { name: "Deca Premium" },
-  { name: "Portobello Shop" },
-  { name: "Lumini Iluminação" },
 ];
 
 export function PartnersMarquee() {
