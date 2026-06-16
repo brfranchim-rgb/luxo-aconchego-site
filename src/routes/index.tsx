@@ -265,11 +265,6 @@ function AuroraGardenPage() {
         </div>
       </section>
 
-      {/* PARCEIROS MARQUEE */}
-      <section id="parceiros">
-        <PartnersMarquee />
-      </section>
-
       {/* FOOTER */}
       <footer className="bg-emerald-night text-cream/80 py-16 px-6 md:px-10">
         <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 items-start">
