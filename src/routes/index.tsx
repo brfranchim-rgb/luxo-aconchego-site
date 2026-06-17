@@ -151,43 +151,6 @@ function AuroraGardenPage() {
         </div>
       </section>
 
-      {/* SOBRE */}
-      <section id="sobre" className="py-28 px-6 md:px-10 bg-cream">
-        <div className="max-w-6xl mx-auto text-center">
-          <GoldOrnament label="SOBRE O CONDOMÍNIO" />
-          <h2 className="font-display text-4xl md:text-6xl text-emerald-night leading-tight">
-            Uma obra-prima residencial
-            <br />
-            <em className="font-serif italic text-gold font-normal">para quem vive o extraordinário.</em>
-          </h2>
-          <p className="mt-8 font-serif text-xl md:text-2xl text-emerald-night/80 max-w-3xl mx-auto leading-relaxed">
-            Cada detalhe do Aurora Garden foi concebido para celebrar o conforto, a privacidade
-            e a beleza atemporal. Linhas arquitetônicas contemporâneas convivem com jardins suspensos,
-            criando um refúgio sereno em meio à efervescência da cidade.
-          </p>
-        </div>
-
-        <div className="max-w-6xl mx-auto mt-20 grid md:grid-cols-4 gap-8">
-          {[
-            { t: "Acabamento Premium", d: "Materiais nobres selecionados em cada superfície." },
-            { t: "Áreas Verdes", d: "Jardins suspensos, paisagismo assinuedo e lazer completo." },
-            { t: "Segurança e Tecnologia", d: "Sistema integrado 24h, automação e portaria blindada." },
-            { t: "Vagas Cobertas", d: "Garagem ampla com vagas privativas e área para visitantes." },
-          ].map((f) => (
-            <div key={f.t} className="text-center px-4">
-              <div className="mx-auto w-14 h-14 border border-gold rotate-45 flex items-center justify-center mb-5">
-                <span className="-rotate-45 text-gold text-xl">◆</span>
-              </div>
-              <h3 className="font-display tracking-[0.18em] text-sm text-emerald-night uppercase">
-                {f.t}
-              </h3>
-              <p className="mt-3 font-serif text-base text-emerald-night/70 italic">{f.d}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-
       {/* LAZER GALLERY */}
       <section id="lazer" className="py-28 px-6 md:px-10 bg-emerald-night text-cream">
         <div className="max-w-6xl mx-auto text-center mb-16">
