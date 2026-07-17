@@ -12,8 +12,11 @@ export function PartnersMarquee() {
     <section className="bg-emerald-night border-y border-gold/30 overflow-hidden">
       <div className="py-5 text-center">
         <span className="font-sans text-[0.7rem] tracking-luxury text-gold/90">
-          ◆ NOSSOS PARCEIROS ◆
+          ◆ EXCLUSIVIDADE DE VENDA ◆
         </span>
+        <p className="mt-3 font-display text-3xl md:text-4xl tracking-[0.15em] text-gradient-gold font-bold">
+          IMOBILIÁRIA MEDEIROS
+        </p>
       </div>
       <div className="gold-divider opacity-50" />
 
