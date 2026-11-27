@@ -79,16 +79,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "AURORA GARDEN" },
       { name: "description", content: "Medeiros Luxury Living showcases a premium residential development with a focus on comfort and luxury." },
-      { name: "author", content: "Lovable" },
       { property: "og:title", content: "AURORA GARDEN" },
       { property: "og:description", content: "Medeiros Luxury Living showcases a premium residential development with a focus on comfort and luxury." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "AURORA GARDEN" },
       { name: "twitter:description", content: "Medeiros Luxury Living showcases a premium residential development with a focus on comfort and luxury." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/293ab79a-beb5-45e3-9347-9abe914eb6fb/id-preview-d311434e--03108332-d98f-476f-9ad9-773171b962d3.lovable.app-1781612171614.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/293ab79a-beb5-45e3-9347-9abe914eb6fb/id-preview-d311434e--03108332-d98f-476f-9ad9-773171b962d3.lovable.app-1781612171614.png" },
     ],
     links: [
       {
